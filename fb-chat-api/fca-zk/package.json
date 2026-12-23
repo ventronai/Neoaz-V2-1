@@ -1,0 +1,1 @@
+{"author":"ZK Zihad","description":"FCA ZK — original Messenger engine by ZK Zihad (appstate login, GraphQL, MQTT/Lightspeed) for ZK Bot","engines":{"node":">=18.0.0"},"keywords":["messenger","fca","chatbot","goatbot"],"license":"MIT","main":"index.js","name":"fca-zk","version":"2.5.0"}

@@ -7,7 +7,7 @@
 	title: "Home"
 }); %>
 
-<h1 class="text-center mt-3">Welcome to Goat Bot!</h1>
+<h1 class="text-center mt-3">Welcome to ZK BOT!</h1>
 
 <ul class="text-center d-block list-unstyled">
 	<li> <i class="fas fa-user-shield"></i> Moderation</li>
@@ -59,7 +59,7 @@
 		<div class="row">
 			<div class="col-lg-8 mx-auto">
 				<h2 class="text-center mb-4">Dễ dàng tạo các lệnh tùy chỉnh của riêng bạn</h2>
-				<p class="text-center">Goat Bot cung cấp cho bạn toàn quyền kiểm soát để tạo ra lệnh của riêng bạn.</p>
+				<p class="text-center">ZK BOT cung cấp cho bạn toàn quyền kiểm soát để tạo ra lệnh của riêng bạn.</p>
 			</div>
 		</div>
 	</div>

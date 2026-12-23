@@ -1,6 +1,6 @@
 <img src="https://i.ibb.co/RQ28H2p/banner.png" alt="banner">
-<h1 align="center"><img src="./dashboard/images/logo-non-bg.png" width="22px"> Goat Bot - Bot Chat Messenger</h1>
-<p align="center"><b>Modified and enhanced by <a href="https://github.com/lazyneoaz">@lazyneoaz</a></b></p>
+<h1 align="center"><img src="./dashboard/images/logo-non-bg.png" width="22px"> ZK BOT - Bot Chat Messenger</h1>
+<p align="center"><b>ZK BOT by ZK Zihad</b> · Engine: FCA ZK by ZK Zihad<br>Based on Goat-Bot-V2 by NTKhang, modified and enhanced by <a href="https://github.com/lazyneoaz">@lazyneoaz</a></p>
 
 <p align="center">
 	<a href="https://nodejs.org/dist/v20.18.1">
@@ -18,8 +18,8 @@
 
 - [📝 **Note**](#-note)
 - [🚧 **Requirement**](#-requirement)
-- [✨ **Features (fca-meta build)**](#-features-fca-meta-build)
-- [📡 **Chat API — fca-meta**](#-chat-api--fca-meta)
+- [✨ **Features (FCA ZK build)**](#-features-FCA ZK-build)
+- [📡 **Chat API — FCA ZK**](#-chat-api--FCA ZK)
 - [📝 **Tutorial**](#-tutorial)
 - [💡 **How it works?**](#-how-it-works)
 - [🔔 **How to get notification when have new update?**](#-how-to-get-notification-when-have-new-update)
@@ -40,8 +40,8 @@
 - So, I recommend using a clone account (one that you're willing to throw away at any time)
 - ***I am not responsible for any problems that may arise from using this bot.***
 
-### 📡 **Session reliability (fca-meta)**
-- This build uses the [`fca-meta`](https://www.npmjs.com/package/fca-meta) npm package (`0.0.1`) as the chat API. It speaks the current Meta Lightspeed/DGW protocol, so it avoids the logout/suspend issues of the legacy MQTT endpoint.
+### 📡 **Session reliability (FCA ZK)**
+- This build uses the [`FCA ZK`](https://www.npmjs.com/package/FCA ZK) npm package (`0.0.1`) as the chat API. It speaks the current Meta Lightspeed/DGW protocol, so it avoids the logout/suspend issues of the legacy MQTT endpoint.
 - **Cookie rotation** is applied on every HTTP response (mautrix `Cookies.UpdateFromResponse`), and `autoRefreshFbstate` persists the rotated cookies back to `account.txt`, so short-lived cookies (`fr`, `sb`) never go stale on a long-running bot.
 - **Stale bootstrap recovery**: a request rejected with `1357001`/`1357004` (the "text works but uploads don't" case) triggers one full reconnect that re-reads the bootstrap page and retries, instead of failing every later request.
 - **Periodic reconnect** (mautrix `periodicReconnect`) force-refreshes the session every 20h by default, so tokens and sync cursors never go stale.
@@ -50,7 +50,7 @@
 - **Node.js 20.x or newer is required** — this build targets the modern runtime, and the prebuilt `canvas`/`sqlite3` binaries need Node 20+. [Download](https://nodejs.org/dist/v20.18.1) | [Home](https://nodejs.org/en/download/) | [Other versions](https://nodejs.org/en/download/releases/)
 - Knowledge of **programming**, javascript, nodejs, unofficial facebook api
 
-## ✨ **Features (fca-meta build)**
+## ✨ **Features (FCA ZK build)**
 
 This fork adds Messenger features that the stock Goat-Bot-V2 does not ship. Each one is a ready command under `scripts/cmds/`.
 
@@ -70,9 +70,9 @@ This fork adds Messenger features that the stock Goat-Bot-V2 does not ship. Each
 
 Other additions: **cookie rotation** back to `account.txt`, **stale-session recovery**, **full/periodic reconnect**, and a reworked **event formatter** that keeps the legacy `fb-chat-api` event shape and de-duplicates replayed messages.
 
-## 📡 **Chat API — fca-meta**
+## 📡 **Chat API — FCA ZK**
 
-The bot loads its chat API from the published [`fca-meta`](https://www.npmjs.com/package/fca-meta) package:
+The bot loads its chat API from the published [`FCA ZK`](https://www.npmjs.com/package/FCA ZK) package:
 
 ```bash
 npm install
@@ -81,10 +81,10 @@ npm install
 `bot/login/login.js` resolves it as a normal dependency:
 
 ```js
-const login = require("fca-meta");
+const login = require("FCA ZK");
 ```
 
-`fca-meta` is `fb-chat-api` compatible, so the bot's existing `api.sendMessage` / `api.listenMqtt` code needs no changes. It is backed by a hosted `fca-meta-server` that holds the protocol implementation, and your cookies are only used to establish your own session (encrypted at rest).
+`FCA ZK` is `fb-chat-api` compatible, so the bot's existing `api.sendMessage` / `api.listenMqtt` code needs no changes. It is backed by a hosted `FCA ZK-server` that holds the protocol implementation, and your cookies are only used to establish your own session (encrypted at rest).
 
 - **Session** — cookie/appState login, realtime listening, `getAppState`, `refreshFb_dtsg`, `forceReconnect`, `logout`.
 - **Messaging** — `sendMessage`, `editMessage`, `unsendMessage`, `setMessageReaction`, `bumpMessage`/`bumpThread`, polls, attachments.
@@ -353,7 +353,7 @@ If you have major coding issues with this bot, please join and ask for help.
 
 ## ✨ **Copyright (C)**
 - **[NTKhang (NTKhang03)](https://github.com/ntkhang03)** — original Goat-Bot-V2 author
-- **[lazyneoaz](https://github.com/lazyneoaz)** — modified and enhanced build (fca-meta chat API, music sticker / effect / bump features)
+- **[lazyneoaz](https://github.com/lazyneoaz)** — modified and enhanced build (FCA ZK chat API, music sticker / effect / bump features)
 
 ## 📜 **License**
 

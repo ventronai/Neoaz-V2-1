@@ -1,7 +1,7 @@
 {
-  "name": "goat-bot-v2",
+  "name": "zk-bot",
   "version": "1.5.35",
-  "description": "A simple Bot chat messenger using personal account. Made by NTKhang.",
+  "description": "ZK BOT - Messenger bot by ZK Zihad. Based on Goat-Bot-V2 by NTKhang, Neoaz fork. Engine: FCA ZK by ZK Zihad.",
   "main": "index.js",
   "engines": {
     "node": ">=20",
@@ -21,7 +21,6 @@
     "express-fileupload": "^1.4.0",
     "express-rate-limit": "^6.5.2",
     "express-session": "^1.17.3",
-    "neokex-fca": "5.0.6",
     "form-data": "^4.0.0",
     "fs-extra": "^11.1.0",
     "googleapis": "^100.0.0",
@@ -48,14 +47,15 @@
     "tinyurl": "^1.1.7",
     "totp-generator": "^0.0.13",
     "undici": "^6.29.0",
-    "ws": "^8.22.0"
+    "ws": "^8.22.0",
+    "fca-zk": "^2.5.0"
   },
   "scripts": {
     "start": "node index.js",
     "dev": "cross-env NODE_ENV=development node index.js",
     "prod": "cross-env NODE_ENV=production node index.js"
   },
-  "author": "NTKhang",
+  "author": "ZK Zihad",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -85,5 +85,8 @@
     "prettier": "^2.7.1",
     "prompt-checkbox": "^2.2.0",
     "terser": "^5.15.0"
-  }
+  },
+  "workspaces": [
+    "fb-chat-api/fca-zk"
+  ]
 }

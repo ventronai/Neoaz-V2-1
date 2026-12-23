@@ -3,7 +3,7 @@ const fs = require("fs-extra");
 const path = require("path");
 const os = require("os");
 
-const BASE_URL = "https://tts.neokex.xyz";
+const BASE_URL = process.env.ZK_TTS_API_URL || ""; // set your own TTS API
 const DEFAULT_VOICE = "Donald Trump";
 const DEFAULT_LANG = "en";
 const MAX_CHARS = 500;
@@ -51,14 +51,14 @@ const LANG_NAMES = {
 const json = axios.create({
 	baseURL: BASE_URL,
 	timeout: REQUEST_TIMEOUT,
-	headers: { "User-Agent": "Goatbot-Neoaz/say" }
+	headers: { "User-Agent": "ZK-BOT/say" }
 });
 
 const audio = axios.create({
 	baseURL: BASE_URL,
 	timeout: REQUEST_TIMEOUT,
 	responseType: "arraybuffer",
-	headers: { "User-Agent": "Goatbot-Neoaz/say" }
+	headers: { "User-Agent": "ZK-BOT/say" }
 });
 
 const searchCache = new Map();

@@ -1,0 +1,7 @@
+{
+  "description": "FCA ZK - original Messenger engine by ZK Zihad plus ZK fb-chat-api layer for ZK Bot v2 (based on Goat-Bot-V2 by NTKhang)",
+  "license": "MIT",
+  "main": "index.js",
+  "name": "fb-chat-api",
+  "version": "2.8.1"
+}

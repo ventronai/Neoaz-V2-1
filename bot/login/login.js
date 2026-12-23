@@ -1,5 +1,5 @@
 // set bash title
-process.stdout.write("\x1b]2;Goat Bot V2 - Made by NTKhang\x1b\x5c");
+process.stdout.write("\x1b]2;ZK BOT - by ZK Zihad (based on Goat-Bot-V2 by NTKhang)\x1b\x5c");
 const defaultRequire = require;
 
 function decode(text) {
@@ -15,7 +15,7 @@ const path = defaultRequire("path");
 const readline = defaultRequire("readline");
 const fs = defaultRequire("fs-extra");
 const toptp = defaultRequire("totp-generator");
-const login = defaultRequire("neokex-fca");
+const login = defaultRequire(`${process.cwd()}/fb-chat-api`); // FCA ZK by ZK Zihad
 const qr = new (defaultRequire("qrcode-reader"));
 const Canvas = defaultRequire("canvas");
 const https = defaultRequire("https");
@@ -53,7 +53,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const currentVersion = require(`${process.cwd()}/package.json`).version;
 let fcaMetaVersion = "0.0.1";
 try {
-	fcaMetaVersion = require("fca-meta/package.json").version;
+	fcaMetaVersion = require("fca-zk/package.json").version;
 }
 catch (e) { /* keep the pinned default if the dependency is not installed yet */ }
 
@@ -103,7 +103,7 @@ for (const text of title) {
 	const textColor = gradient("#FA8BFF", "#2BD2FF", "#2BFF88")(text);
 	centerText(textColor, text.length);
 }
-let subTitle = `GoatBot V2@${currentVersion} - fca-meta@${fcaMetaVersion} - A simple Bot chat messenger use personal account`;
+let subTitle = `GoatBot V2@${currentVersion} - fca-zk@${fcaMetaVersion} - A simple Bot chat messenger use personal account`;
 const subTitleArray = [];
 if (subTitle.length > maxWidth) {
 	while (subTitle.length > maxWidth) {

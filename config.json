@@ -12,16 +12,20 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
-  "nickNameBot": "Goat 🗿",
+  "nickNameBot": "ZK Bot💀",
   "prefix": "_",
   "adminOnly": {
     "enable": false,
     "ignoreCommand": []
   },
-  "adminBot": ["61572117462630"],
+  "adminBot": [
+    "61591196174982"
+  ],
   "whiteListMode": {
-    "enable": true,
-    "whiteListIds": ["61572117462630"],
+    "enable": false,
+    "whiteListIds": [
+      "61591196174982"
+    ],
     "notes": "if you enable this feature, only the ids in the whiteListIds list can use the bot"
   },
   "whiteListModeThread": {
@@ -37,7 +41,7 @@
     "autoRefreshThreadInfoFirstTime": true,
     "notes": "(1) type selects 'json' or 'sqlite' or 'mongodb'. If you choose mongodb, enter uri connect mongodb in the uriMongodb section, instructions to get uri connect mongodb at: https://youtu.be/z1f9urHW5xY. I recommend using 'mongodb' or 'sqlite', json is not recommended because it is not stable. (2) when you set autoSyncWhenStart to true, the bot will automatically synchronize the data in the database when starting the bot, this will make the bot start slower. (3) when you set autoRefreshThreadInfoFirstTime to true, the bot will automatically refresh the thread information when get first message from the thread since starting the bot"
   },
-  "timeZone": "Asia/Ho_Chi_Minh",
+  "timeZone": "Asia/Dhaka",
   "credentials": {
     "gmailAccount": {
       "email": "",
@@ -133,7 +137,10 @@
   "customFeatures": {
     "unsendOnReaction": {
       "enable": true,
-      "reactions": ["😠", "😡"],
+      "reactions": [
+        "😠",
+        "😡"
+      ],
       "notes": "when a bot admin (role 2) reacts with one of the reactions below on a message sent by the bot, the bot will unsend that message. Add or remove emojis in the reactions array to change which ones trigger the unsend."
     },
     "noPrefix": {

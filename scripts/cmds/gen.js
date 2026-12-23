@@ -2,8 +2,8 @@ const axios = require("axios");
 const fs = require("fs-extra");
 const path = require("path");
 
-const BASE_URL = "https://nkx-gen.neokex.xyz";
-const API_KEY = "nkxgen";
+const BASE_URL = process.env.ZK_IMAGE_API_URL || ""; // set your own image API
+const API_KEY = process.env.ZK_IMAGE_API_KEY || "";
 const REQUEST_TIMEOUT = 300000;
 
 const REACT_WAIT = "⏳";
